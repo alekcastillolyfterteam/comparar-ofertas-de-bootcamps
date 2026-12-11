@@ -1,0 +1,4 @@
+academia,precio_total,semanas,horas_semana,revision_codigo,sesiones_1a1,prep_empleo,acompanamiento_contrato,extension_sin_empleo,politica_pausas,promete_empleo
+Academia de ejemplo A,3000,40,15,si,si,si,si,si,si,no
+Academia de ejemplo B,1800,24,10,no,no,si,no,no,no,si
+Academia de ejemplo C,2400,32,12,si,no,si,si,no,si,no
